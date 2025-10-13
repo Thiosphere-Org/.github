@@ -18,7 +18,7 @@ Leveraging aeroponics, community sourced growing knowledge and local consumers; 
 
 ## Materials Needed
 One Thiosphere™ is made from:
- - 100 8'-2"x4" lumber pieces
+ - 200 8'-2"x4" lumber pieces
  - XX 4'x8' panels
  - X Large buckets of screws
  - Table Saw, Miter Saw, Drill, and a handful of common tools
